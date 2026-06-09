@@ -1,0 +1,50 @@
+[
+  {
+    "id": "76e1ed68",
+    "isin": "",
+    "issuer": "",
+    "created_at": "2026-06-09T16:17:37.264730",
+    "updated_at": "2026-06-09T16:17:37.264730",
+    "params": {
+      "isin": "",
+      "issuer": "",
+      "par_value": 1000000.0,
+      "clean_price": 95.0,
+      "coupon_rate": 8.0,
+      "interest_frequency": 2,
+      "settle_date": "2024-01-15",
+      "last_interest_date": "2023-07-15",
+      "next_interest_date": "2024-07-15",
+      "maturity_date": "2029-01-15",
+      "discount": -50000.000000000044,
+      "premium": 0.0,
+      "coupon_dates": []
+    },
+    "transactions": [],
+    "notes": ""
+  },
+  {
+    "id": "0c00c934",
+    "isin": "AA777",
+    "issuer": "uz",
+    "created_at": "2026-06-09T16:33:49.160129",
+    "updated_at": "2026-06-09T16:59:59.479816",
+    "params": {
+      "isin": "AA777",
+      "issuer": "uz",
+      "par_value": 137000000.0,
+      "clean_price": 99.86328125,
+      "coupon_rate": 4.0,
+      "interest_frequency": 2,
+      "settle_date": "2026-05-14",
+      "last_interest_date": "2026-01-31",
+      "next_interest_date": "2026-07-31",
+      "maturity_date": "2029-07-31",
+      "discount": -187304.68749999694,
+      "premium": 0.0,
+      "coupon_dates": []
+    },
+    "transactions": [],
+    "notes": ""
+  }
+]
